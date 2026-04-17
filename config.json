@@ -1,0 +1,8 @@
+{
+  "radios": [],
+  "speech": {
+    "enabled": true,
+    "voice": "",
+    "rate": 150
+  }
+}
