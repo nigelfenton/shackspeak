@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+# audio outputs + the downloaded reference clip (regenerable / copyright)
+*.wav
+*.mp3
+zen_tmp*
+.cache/

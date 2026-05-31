@@ -1,0 +1,11 @@
+# ShackSpeak (Python 3.12 venv)
+faster-whisper        # local speech-to-text (Whisper / CTranslate2; pulls in av)
+sounddevice           # mic capture
+numpy
+pynput                # push-to-talk key detection
+websocket-client      # TCI link to AetherSDR
+webrtcvad-wheels      # voice-activity detection (wake-word mode)
+truststore            # trust the Windows cert store (AV HTTPS inspection)
+# TTS (Zen voice)
+edge-tts              # Microsoft neural voices (CLOUD) — Zen = en-GB-Thomas
+pyttsx3               # local SAPI fallback
